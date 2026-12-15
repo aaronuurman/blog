@@ -17,9 +17,9 @@ published: true
 
 At the beginning of this year, we had kind of funny situation in a company where
 I worked before. We were developing a portal and there needed to be done some
-Javascript development. And somehow, we had managed to get all people into team
-without good Javascript skill - even the front-end guy 😂<br /> So we had to
-develop a Javascript app and we decided that I'm going to do this.
+JavaScript development. And somehow, we had managed to get all people into team
+without good JavaScript skills - even the front-end guy 😂<br /> So we had to
+develop a JavaScript app and we decided that I'm going to do this.
 
 <div class="zoom">
 
@@ -32,23 +32,23 @@ develop a Javascript app and we decided that I'm going to do this.
 
 </div>
 
-I must say, that at this point I didn't know much about Javascript.<br />
-My skill was almost nothing - I knew how to import Jquery to project, write some selectors and do
+I must say, that at this point I didn't know much about JavaScript.<br />
+My skill was almost nothing - I knew how to import jQuery into a project, write some selectors and do
 console.log() for debugging.<br /> That was basically all my skill.<br /> I
-think the reason why I was weak in Javascript is that I'm quite new in this
+think the reason why I was weak in JavaScript is that I'm quite new in this
 industry and mostly I worked as a back-end developer.
 
 But yeah, when I got that project I knew that it's going to be really tough
 times. In my personal development, I had this thinking that I wanna be a good
 back-end developer. At this time I didn't want to waste my time on front-end
-languages (at this point I didn't know, that Javascript is used even in the
+languages (at this point I didn't know, that JavaScript is used even in the
 back-end).
 
 I feel that I was at the cross road on this point. I had to think do I finish
-somehow this project and forget all about Javascript or do I really start
-learning Javascript and get good at this.<br /> So I decided that I'm going to
-learn Javascript and it wasn't easy. I worked and learned at the same
-time.<br /> I spent all my free time watching videos about Javascript, reading
+somehow this project and forget all about JavaScript or do I really start
+learning JavaScript and get good at this.<br /> So I decided that I'm going to
+learn JavaScript and it wasn't easy. I worked and learned at the same
+time.<br /> I spent all my free time watching videos about JavaScript, reading
 and writing code - on the train to work and to home, at work and after work at
 home.
 
@@ -70,8 +70,8 @@ would take you now?<br />
 I would answer yes I wanna do this again and the time would be same.
 Only this time I would ship better code with better architecture and with tests.
 
-Now I'm still learning Javascript and will not stop learning and practice it. My
-Javascript skill is pretty good now, I feel confident with this language and I
+Now I'm still learning JavaScript and will not stop learning and practice it. My
+JavaScript skills are pretty good now, I feel confident with this language and I
 will use this in my future project.
 
 So you may ask, Aaron what's the point of this story? This story got me thinking

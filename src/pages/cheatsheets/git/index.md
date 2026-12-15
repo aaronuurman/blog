@@ -11,7 +11,7 @@ title: Git
 git log --pretty='%Cred%h%Creset | %C(yellow)%d%Creset %s %Cgreen(%cr)%Creset %C(cyan)[%an]%Creset' --graph --all
 ```
 
-Will output beautifly formatted git log.
+This outputs a beautifully formatted Git log.
 Since it's a quite long command it would make sense to make a alias for that.
 
 ![Example of git ls](./git-ls.png)

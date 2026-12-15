@@ -5,7 +5,7 @@ title: Yarn
 
 # Yarn
 
-## Run local developement project
+## Run a local development project
 
 ```bash
 yarn run dev

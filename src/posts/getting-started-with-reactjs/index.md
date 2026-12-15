@@ -23,9 +23,9 @@ resources:
 published: true
 ---
 
-It's holidays and I'm having a mini vacation. What else to-do on holidays than
-educate yourself.<br/> First I was thinking to create a separated section for
-this topic because it's huge. Here is a lot of to cover, and a lot of to learn.
+It's holidays and I'm having a mini vacation. What else is there to do on holidays but
+educate yourself?<br/> First I was thinking to create a separated section for
+this topic because it's huge. There's a lot to cover and a lot to learn.
 But then I just decided to continue with a system that I'm currently using for
 my blog, and maybe later refactor it to a different section. Will see what is
 going to happen and figure it out on the fly.<br/>
@@ -33,11 +33,11 @@ going to happen and figure it out on the fly.<br/>
 ## Why React?
 
 How I ended up for this topic is actually thanks to David Jurelius and Mattias
-Petter Johansson. They are a quest hosts one of the channels on Youtube I use to
-watch, I put a link to it down below. And they are building there a React js
-prototype. So I started doing with them this project and just got so excited,
+Petter Johansson. They are guest hosts on one of the YouTube channels I watch.
+I put a link to it down below. They're building a React.js
+prototype there. So I started doing with them this project and just got so excited,
 that thought why not to learn more by myself. <br/> Earlier before these series,
-I have been keeping eye on the Javascript frameworks and libraries and I feel
+I have been keeping an eye on the JavaScript frameworks and libraries and I feel
 that React is the one that suits me the most. There is a lot of discussion on
 the Internet what framework to choose and why. So feel free to do some research
 and find out what would be the best solution for you.<br/>

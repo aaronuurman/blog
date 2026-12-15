@@ -1,5 +1,5 @@
 ---
-title: How to share files between multiple projects in .Net Core?
+title: How to share files between multiple projects in .NET Core?
 date: 2020-04-25
 image: ./dotnet-include-files-outside-project-using-file-linking.jpg
 imageAuthor:

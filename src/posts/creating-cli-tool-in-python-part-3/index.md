@@ -1,5 +1,5 @@
 ---
-title: Creating CLI tool in Python - part 3
+title: Creating a CLI tool in Python - part 3
 date: 2019-11-14
 image: ./creating-cli-tool-in-python-part-3.jpg
 imageAuthor: ['Frank V.', 'https://unsplash.com/@franckinjapan']
@@ -11,7 +11,7 @@ resources: [
   ['https://palletsprojects.com/p/click', 'Click package for CLI creation'],
   ['https://docs.python.org/3/library/unittest.html', 'unittest'],
   ['https://www.crummy.com/software/BeautifulSoup/bs4/doc', Beautiful Soup],
-  ['https://github.com/aaronuurman/assistant', 'Github repository for this post series']
+  ['https://github.com/aaronuurman/assistant', 'GitHub repository for this post series']
 ]
 published: true
 ---
@@ -23,7 +23,7 @@ The second plan is to do a bit of refactoring and make a CLI tool more user-frie
 
 ### Overview
 
-When I started to implement a image option logic I relized that I need to make changes in busines logic and add a project folder option also with a validation. So after this change the whole logic will look as following:
+When I started implementing the image option, I realized I needed to change the business logic and add a project folder option with validation. After this change, the logic will look as follows:
 
 <div class="zoom">
 
@@ -321,7 +321,7 @@ def download_img(imageUrl, filePath):
  request.urlretrieve(downloadEndPoint, filePath)
 ```
 
-In get_image_author I have defined a selector class, then making request and storing response in variable to decode it and parse it using BeatifulSoup. The rest is just to select a correct data from response.
+In get_image_author I have defined a selector class, then making request and storing response in variable to decode it and parse it using BeautifulSoup. The rest is just to select a correct data from response.
 
 ```python
 def get_image_author(imageUrl, file_name):
@@ -353,4 +353,4 @@ def get_image_author(imageUrl, file_name):
 
 In this post, I created an additional two options/parameters to blog command - image and project-path. Created an image download logic and added more unit tests. <br />
 In the next post, I'm going to create a blog post starter file and fill it with some initial data.<br />
-Like always, the source code of this post is available in <a href="https://github.com/aaronuurman/assistant" target='blank'>Github</a>.
+Like always, the source code of this post is available in <a href="https://github.com/aaronuurman/assistant" target='blank'>GitHub</a>.
