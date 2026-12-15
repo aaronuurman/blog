@@ -2,17 +2,19 @@
 title: Introduction to Node.js
 date: 2017-04-05
 image: ./nodejs.png
-imageProvider: [
-  'Node.js',
-  'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
+imageProvider:
+  [
+    'Node.js',
+    'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
 tags:
-- weekend project
-- web tech
-resources: [
-  ['https://nodejs.org/en/', 'Node.js website'],
-  ['https://www.tutorialspoint.com/nodejs/', 'A good Node.js tutorials'],
-]
+  - weekend project
+  - web tech
+resources:
+  [
+    ['https://nodejs.org/en/', 'Node.js website'],
+    ['https://www.tutorialspoint.com/nodejs/', 'A good Node.js tutorials'],
+  ]
 published: true
 ---
 

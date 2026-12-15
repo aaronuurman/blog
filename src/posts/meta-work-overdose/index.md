@@ -2,20 +2,29 @@
 title: Meta-work overdose
 date: 2017-02-17
 image: ./work.jpg
-imageAuthor: [
-  'Todd Quackenbush',
-  'https://unsplash.com/@toddquackenbush?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
-imageProvider: [
-  'Unsplash',
-  'https://unsplash.com/s/photos/work?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
-tags: 
-- blogging
-resources: [
-  ['https://www.youtube.com/watch?v=dIjKJjzRX_E', 'What editor do you use? - FunFunFunction #31'],
-  ['https://personalgrowthmap.com/blog/2009/02/28/work-and-meta-work/', 'Work and Meta-Work'],
-]
+imageAuthor:
+  [
+    'Todd Quackenbush',
+    'https://unsplash.com/@toddquackenbush?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
+imageProvider:
+  [
+    'Unsplash',
+    'https://unsplash.com/s/photos/work?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
+tags:
+  - blogging
+resources:
+  [
+    [
+      'https://www.youtube.com/watch?v=dIjKJjzRX_E',
+      'What editor do you use? - FunFunFunction #31',
+    ],
+    [
+      'https://personalgrowthmap.com/blog/2009/02/28/work-and-meta-work/',
+      'Work and Meta-Work',
+    ],
+  ]
 published: true
 ---
 

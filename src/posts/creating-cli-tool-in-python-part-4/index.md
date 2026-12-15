@@ -5,12 +5,16 @@ image: ./creating-cli-tool-in-python-part-4.jpg
 imageAuthor: ['Franck V.', 'https://unsplash.com/@franckinjapan']
 imageProvider: ['Unsplash', 'https://unsplash.com']
 tags:
-- automation
-resources: [
-  ['https://www.python.org', 'Python'],
-  ['https://docs.python.org/3/library/unittest.html', 'unittest'],
-  ['https://github.com/aaronuurman/assistant', 'GitHub repository for this post series']
-]
+  - automation
+resources:
+  [
+    ['https://www.python.org', 'Python'],
+    ['https://docs.python.org/3/library/unittest.html', 'unittest'],
+    [
+      'https://github.com/aaronuurman/assistant',
+      'GitHub repository for this post series',
+    ],
+  ]
 published: true
 ---
 
