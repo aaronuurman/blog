@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Tags from '../components/Tags.astro'
+import {postsByTag} from '../posts'
+const groups = await postsByTag()
+---
+
+<Layout title="All tags">
+  <h1>All tags</h1>
+  <Tags tags={[...groups.keys()]} groups={groups} />
+</Layout>

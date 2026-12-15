@@ -1,0 +1,114 @@
+---
+import button from './Button/copy.module.css'
+---
+
+<div class="markdown">
+  <slot />
+  <template id="copy-button"
+    ><button type="button" class={button.btn_copy}>Copy</button></template
+  >
+  <dialog aria-label="Enlarged image">
+    <button type="button" aria-label="Close">×</button>
+  </dialog>
+</div>
+<script>
+  const markdown = document.querySelector<HTMLElement>('.markdown')!
+  const template = markdown.querySelector<HTMLTemplateElement>('#copy-button')!
+  for (const pre of markdown.querySelectorAll('pre')) {
+    const wrapper = document.createElement('div')
+    wrapper.style.position = 'relative'
+    const button = template.content.firstElementChild!.cloneNode(
+      true,
+    ) as HTMLButtonElement
+    button.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(pre.textContent ?? '')
+        button.textContent = 'Copied!'
+      } catch {
+        button.textContent = 'Copy failed'
+      }
+      setTimeout(() => (button.textContent = 'Copy'), 2000)
+    }
+    pre.replaceWith(wrapper)
+    wrapper.append(button, pre)
+  }
+  const dialog = markdown.querySelector('dialog')!
+  dialog.onclick = () => dialog.close()
+  for (const image of markdown.querySelectorAll<HTMLImageElement>(
+    '.zoom img',
+  )) {
+    const button = document.createElement('button')
+    button.type = 'button'
+    button.setAttribute('aria-label', `Enlarge ${image.alt}`)
+    image.replaceWith(button)
+    button.append(image)
+    button.onclick = () => {
+      dialog.querySelector('img')?.remove()
+      dialog.append(image.cloneNode(true))
+      dialog.showModal()
+    }
+  }
+  for (const link of markdown.querySelectorAll<HTMLAnchorElement>(
+    'a[href^="http"]',
+  )) {
+    link.target = '_blank'
+    link.rel = 'nofollow noopener'
+  }
+</script>
+<style is:global>
+  .markdown p > img:only-child {
+    display: block;
+  }
+  .markdown pre {
+    margin: 1em 0;
+    padding: 1em;
+    overflow-x: auto;
+    border-radius: 3px;
+    counter-reset: line;
+    font: 1rem 'Courier New', Courier, monospace;
+  }
+  .markdown pre code {
+    font: inherit;
+  }
+  .markdown pre .line::before {
+    counter-increment: line;
+    content: counter(line);
+    display: inline-block;
+    width: 2em;
+    opacity: 0.3;
+    user-select: none;
+  }
+  .markdown :not(pre) > code {
+    background: lightgray;
+  }
+  .markdown .zoom {
+    padding: 1em 0;
+  }
+  .markdown .zoom button,
+  .markdown dialog button {
+    cursor: pointer;
+    border: none;
+    background: none;
+  }
+  .markdown dialog {
+    margin: auto;
+    border: 0;
+    background: none;
+    overflow: visible;
+  }
+  .markdown dialog::backdrop {
+    background: rgba(24, 24, 24, 0.96);
+  }
+  .markdown dialog img {
+    max-height: 90vh;
+    max-width: 90vw;
+    width: auto;
+  }
+  .markdown dialog button {
+    position: fixed;
+    top: 1rem;
+    right: 2rem;
+    color: white;
+    font-size: 2rem;
+  }
+</style>

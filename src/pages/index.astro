@@ -1,0 +1,9 @@
+---
+import Layout from '../layouts/Layout.astro'
+import Articles from '../components/Articles.astro'
+import {publishedPosts} from '../posts'
+---
+
+<Layout title="Latest blog posts"
+  ><Articles posts={await publishedPosts()} /></Layout
+>

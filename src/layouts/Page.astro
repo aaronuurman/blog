@@ -1,0 +1,13 @@
+---
+import type {MarkdownLayoutProps} from 'astro'
+import Layout from './Layout.astro'
+import Markdown from '../components/Markdown.astro'
+import s from '../styles/spacing.module.css'
+type Props = MarkdownLayoutProps<{title: string}>
+---
+
+<Layout title={Astro.props.frontmatter.title}>
+  <article class:list={[s.p_x_08, s.p_b_2]}>
+    <Markdown><slot /></Markdown>
+  </article>
+</Layout>

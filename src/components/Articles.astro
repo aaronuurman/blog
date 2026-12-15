@@ -1,0 +1,87 @@
+---
+import {Image} from 'astro:assets'
+import {convert} from 'html-to-text'
+import type {Post} from '../posts'
+import Tags from './Tags.astro'
+import grid from './Articles/articles.module.css'
+import card from './PostOverview/postOverview.module.css'
+import footer from './PostOverviewFooter/postOverviewFooter.module.css'
+import s from '../styles/spacing.module.css'
+
+interface Props {
+  posts: Post[]
+  tagged?: boolean
+}
+const {posts, tagged} = Astro.props
+function formatDate(date: Date) {
+  const day = date.getUTCDate()
+  const month = date.toLocaleString('en-US', {month: 'short', timeZone: 'UTC'})
+  const year = date.getUTCFullYear()
+  if (tagged) return `${String(day).padStart(2, '0')} ${month} ${year}`
+  const suffix =
+    day >= 11 && day <= 13 ? 'th' : (['th', 'st', 'nd', 'rd'][day % 10] ?? 'th')
+  return `${month} ${day}${suffix} ${year}`
+}
+---
+
+<div class={grid.articles}>
+  {
+    posts.map((post) => {
+      const {title, image, tags, date} = post.data
+      const href = `/${post.id}/`
+      const text = convert(post.rendered?.html ?? '', {
+        selectors: [
+          {selector: 'img', format: 'skip'},
+          {selector: 'a', options: {ignoreHref: true}},
+        ],
+      })
+        .replace(/\s+/g, ' ')
+        .trim()
+      const length = tagged ? 140 : 250
+      const excerpt =
+        text.length > length
+          ? text.slice(0, length).replace(/\s+\S*$/, '') + '…'
+          : text
+      const minutes = Math.ceil(text.split(' ').length / 200)
+      return (
+        <article class={card.postoverview}>
+          <a href={href} aria-label={title}>
+            <Image
+              src={image}
+              alt=""
+              class={card.cover}
+              width={980}
+              widths={[480, 980]}
+              sizes="(max-width: 980px) 100vw, 980px"
+            />
+          </a>
+          <section class={s.p_1}>
+            <Tags tags={tags} />
+            <a href={href}>
+              <>
+                <h2>{title}</h2>
+                <p>{excerpt}</p>
+              </>
+            </a>
+          </section>
+          <div class:list={[footer.post_overview_footer, s.p_1, s.m_t_2]}>
+            <div>{formatDate(date)}</div>
+            <div>
+              {minutes} {minutes === 1 ? 'minute' : 'minutes'} to read
+            </div>
+          </div>
+        </article>
+      )
+    })
+  }
+</div>
+<style>
+  article {
+    min-width: 0;
+  }
+  img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+  }
+</style>
