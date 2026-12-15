@@ -4,15 +4,19 @@ date: 2019-11-14
 image: ./creating-cli-tool-in-python-part-3.jpg
 imageAuthor: ['Frank V.', 'https://unsplash.com/@franckinjapan']
 imageProvider: ['Unsplash', 'https://unsplash.com']
-tags: 
-- automation
-resources: [
-  ['https://www.python.org/', 'Python'],
-  ['https://palletsprojects.com/p/click', 'Click package for CLI creation'],
-  ['https://docs.python.org/3/library/unittest.html', 'unittest'],
-  ['https://www.crummy.com/software/BeautifulSoup/bs4/doc', Beautiful Soup],
-  ['https://github.com/aaronuurman/assistant', 'GitHub repository for this post series']
-]
+tags:
+  - automation
+resources:
+  [
+    ['https://www.python.org/', 'Python'],
+    ['https://palletsprojects.com/p/click', 'Click package for CLI creation'],
+    ['https://docs.python.org/3/library/unittest.html', 'unittest'],
+    ['https://www.crummy.com/software/BeautifulSoup/bs4/doc', Beautiful Soup],
+    [
+      'https://github.com/aaronuurman/assistant',
+      'GitHub repository for this post series',
+    ],
+  ]
 published: true
 ---
 

@@ -2,22 +2,31 @@
 title: Namespaces
 date: 2016-07-08
 image: ./space.jpg
-imageAuthor: [
-  'Alexander Andrews',
-  'https://unsplash.com/@alex_andrews?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
-imageProvider: [
-  'Unsplash',
-  'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
+imageAuthor:
+  [
+    'Alexander Andrews',
+    'https://unsplash.com/@alex_andrews?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
+imageProvider:
+  [
+    'Unsplash',
+    'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
 tags:
-- oop
-resources: [
-  ['https://www.udemy.com/', 'Udemy'],
-  ['https://programmingwithmosh.com/', 'Moshfegh Hamedani’s blog'],
-  ['https://www.udemy.com/entity-framework-tutorial/learn/v4/overview', 'Entity Framework in Depth'],
-  ['https://www.udemy.com/the-complete-aspnet-mvc-5-course/learn/v4/overview', 'The Complete ASP.NET MVC 5 Course']
-]
+  - oop
+resources:
+  [
+    ['https://www.udemy.com/', 'Udemy'],
+    ['https://programmingwithmosh.com/', 'Moshfegh Hamedani’s blog'],
+    [
+      'https://www.udemy.com/entity-framework-tutorial/learn/v4/overview',
+      'Entity Framework in Depth',
+    ],
+    [
+      'https://www.udemy.com/the-complete-aspnet-mvc-5-course/learn/v4/overview',
+      'The Complete ASP.NET MVC 5 Course',
+    ],
+  ]
 published: true
 ---
 

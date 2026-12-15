@@ -2,16 +2,18 @@
 title: Classes
 date: 2017-01-01
 image: ./classes.jpg
-imageAuthor: [
-  'Jeremy Vessey',
-  'https://unsplash.com/@jeremyvessey?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
-imageProvider: [
-  'Unsplash',
-  'https://unsplash.com/s/photos/fox?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
+imageAuthor:
+  [
+    'Jeremy Vessey',
+    'https://unsplash.com/@jeremyvessey?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
+imageProvider:
+  [
+    'Unsplash',
+    'https://unsplash.com/s/photos/fox?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
 tags:
-- oop
+  - oop
 published: true
 ---
 

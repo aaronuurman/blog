@@ -2,18 +2,22 @@
 title: Vagrant up and running
 date: 2017-04-12
 image: ./vagrant.png
-imageProvider: [
-  'HashiCorp',
-  'https://www.hashicorp.com/brand'
-]
+imageProvider: ['HashiCorp', 'https://www.hashicorp.com/brand']
 tags:
-- weekend project
-- web tech
-resources: [
-  ['https://www.vagrantup.com/docs/', 'Vagrant website'],
-  ['https://danilodellaquila.com/en/blog/vagrant-and-virtualbox-installation-on-fedora', 'Vagrant and VirtualBox Installation on Fedora - by D. Dellaquila'],
-  ['https://stackoverflow.com/questions/22717428/vagrant-error-failed-to-mount-folders-in-linux-guest', 'Stack Overflow answer for mounting problem']
-]
+  - weekend project
+  - web tech
+resources:
+  [
+    ['https://www.vagrantup.com/docs/', 'Vagrant website'],
+    [
+      'https://danilodellaquila.com/en/blog/vagrant-and-virtualbox-installation-on-fedora',
+      'Vagrant and VirtualBox Installation on Fedora - by D. Dellaquila',
+    ],
+    [
+      'https://stackoverflow.com/questions/22717428/vagrant-error-failed-to-mount-folders-in-linux-guest',
+      'Stack Overflow answer for mounting problem',
+    ],
+  ]
 published: true
 ---
 

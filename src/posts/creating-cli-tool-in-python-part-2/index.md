@@ -2,19 +2,24 @@
 title: Creating a CLI tool in Python - part 2
 date: 2019-11-04
 image: ./cli.jpg
-imageAuthor: [
-  'ZMorph Multitool 3D Printer',
-  'https://unsplash.com/@zmorph3d?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
+imageAuthor:
+  [
+    'ZMorph Multitool 3D Printer',
+    'https://unsplash.com/@zmorph3d?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
 imageProvider: ['Unsplash', 'https://unsplash.com']
-tags: 
-- automation
-resources: [
-  ['https://www.python.org/', 'Python'],
-  ['https://palletsprojects.com/p/click', 'Click package for CLI creation'],
-  ['https://docs.python.org/3/library/unittest.html', 'unittest'],
-  ['https://github.com/aaronuurman/assistant', 'GitHub repository for this post series']
-]
+tags:
+  - automation
+resources:
+  [
+    ['https://www.python.org/', 'Python'],
+    ['https://palletsprojects.com/p/click', 'Click package for CLI creation'],
+    ['https://docs.python.org/3/library/unittest.html', 'unittest'],
+    [
+      'https://github.com/aaronuurman/assistant',
+      'GitHub repository for this post series',
+    ],
+  ]
 published: true
 ---
 

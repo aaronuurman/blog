@@ -2,21 +2,30 @@
 title: Common Language Runtime
 date: 2017-08-19
 image: ./clr.jpg
-imageAuthor: [
-  'Battlecreek Coffee Roasters',
-  'https://unsplash.com/@battlecreekcoffeeroasters?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
-imageProvider: [
-  'Unsplash',
-  'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
+imageAuthor:
+  [
+    'Battlecreek Coffee Roasters',
+    'https://unsplash.com/@battlecreekcoffeeroasters?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
+imageProvider:
+  [
+    'Unsplash',
+    'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
 tags:
-- in depth
-resources: [
-  ['https://en.wikipedia.org/wiki/Common_Language_Runtime', 'Wikipedia - CLR'],
-  ['https://www.youtube.com/watch?v=gfkTfcpWqAY', 'Programming with Mosh'],
-  ['https://unsplash.com/search/photos/language?photo=yiptq3TFiX8', 'Photo by Erik Eastman on Unsplash'],
-]
+  - in depth
+resources:
+  [
+    [
+      'https://en.wikipedia.org/wiki/Common_Language_Runtime',
+      'Wikipedia - CLR',
+    ],
+    ['https://www.youtube.com/watch?v=gfkTfcpWqAY', 'Programming with Mosh'],
+    [
+      'https://unsplash.com/search/photos/language?photo=yiptq3TFiX8',
+      'Photo by Erik Eastman on Unsplash',
+    ],
+  ]
 published: true
 ---
 

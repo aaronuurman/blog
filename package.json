@@ -13,6 +13,10 @@
     "dev-m": "astro dev --host 0.0.0.0 --port 8000",
     "preview": "astro preview",
     "check": "astro check",
+    "check:format": "prettier --check .",
+    "check:spelling": "cspell --no-progress README.md \"src/**/*.md\"",
+    "check:links": "linkinator \"**/*.html\" --server-root dist --check-fragments --check-css --skip \"^(?!http://127[.]0[.]0[.]1:[0-9]+/)\"",
+    "ci": "npm run check && npm run check:format && npm run check:spelling && npm run build && npm run check:links",
     "format": "prettier --write ."
   },
   "dependencies": {
@@ -23,6 +27,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/html-to-text": "^9.0.4",
+    "cspell": "^10.7.0",
+    "linkinator": "^8.1.0",
     "prettier": "^3.6.2",
     "prettier-plugin-astro": "^0.14.1",
     "typescript": "~5.9.3"

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - name: Check Astro and TypeScript
+        run: npm run check
+      - name: Check formatting
+        run: npm run check:format
+      - name: Check Markdown spelling
+        run: npm run check:spelling
+      - name: Build production site
+        run: npm run build
+      - name: Check internal links and assets
+        run: npm run check:links

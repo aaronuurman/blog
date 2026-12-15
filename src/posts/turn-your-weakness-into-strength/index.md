@@ -2,16 +2,18 @@
 title: Turn your weakness into strength
 date: 2017-08-03
 image: ./weakness.jpg
-imageAuthor: [
-  'Jamille Queiroz',
-  'https://unsplash.com/@jamillejqueiroz?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
-imageProvider: [
-  'Unsplash',
-  'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
+imageAuthor:
+  [
+    'Jamille Queiroz',
+    'https://unsplash.com/@jamillejqueiroz?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
+imageProvider:
+  [
+    'Unsplash',
+    'https://unsplash.com/?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
 tags:
-- blogging
+  - blogging
 published: true
 ---
 

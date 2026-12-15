@@ -2,22 +2,28 @@
 title: How to create a bootable Linux USB flash drive via the CLI?
 date: 2020-05-21
 image: ./usb.jpg
-imageAuthor: [
-  'Markus Winkler',
-  'https://unsplash.com/@markuswinkler?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
-imageProvider: [
-  'Unsplash',
-  'https://unsplash.com/s/photos/usb?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'
-]
+imageAuthor:
+  [
+    'Markus Winkler',
+    'https://unsplash.com/@markuswinkler?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
+imageProvider:
+  [
+    'Unsplash',
+    'https://unsplash.com/s/photos/usb?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText',
+  ]
 tags:
-- linux
-- cli
-resources: [
-  ['https://getfedora.org/en/workstation/download/', 'Fedora Workstation Download'],
-  ['https://ss64.com/bash/dd.html', 'dd command'],
-  ['https://ss64.com/bash/lsblk.html', 'lsblk command']
-]
+  - linux
+  - cli
+resources:
+  [
+    [
+      'https://getfedora.org/en/workstation/download/',
+      'Fedora Workstation Download',
+    ],
+    ['https://ss64.com/bash/dd.html', 'dd command'],
+    ['https://ss64.com/bash/lsblk.html', 'lsblk command'],
+  ]
 published: true
 ---
 
