@@ -1,5 +1,5 @@
 ---
-title: How to create bootable linux USB flash drive via CLI?
+title: How to create a bootable Linux USB flash drive via the CLI?
 date: 2020-05-21
 image: ./usb.jpg
 imageAuthor: [

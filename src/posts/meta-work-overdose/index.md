@@ -37,7 +37,7 @@ are not so productive as we should be... Meta-work enables us to develop a
 supporting system for our work, but it shouldn’t replace the actual work we need
 to get done.
 
-Mattias Petter Johansson (Software engineer at Spotify) in one of his Youtube
+Mattias Petter Johansson (Software engineer at Spotify) in one of his YouTube
 channel video, called "What editor do you use?", made a good point. That for him
 it's really easy to fall into the trap of using meta-work as a type of
 procrastination. I totally agree with him - I have felt the same, even though I

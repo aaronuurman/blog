@@ -16,8 +16,8 @@ tags:
 resources: [
   ['https://lesscss.org/', 'Less website'],
   ['https://www.tutorialspoint.com/less/', 'A good less tutorials'],
-  ['https://codepen.io/aaronuurman/pen/YZPYbW', 'Custom 404 in codepen'],
-  ['https://github.com/aaronuurman/learning-less', 'Custom 404 in github'],
+  ['https://codepen.io/aaronuurman/pen/YZPYbW', 'Custom 404 on CodePen'],
+  ['https://github.com/aaronuurman/learning-less', 'Custom 404 on GitHub'],
 ]
 published: true
 ---

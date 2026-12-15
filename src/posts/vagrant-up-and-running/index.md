@@ -3,7 +3,7 @@ title: Vagrant up and running
 date: 2017-04-12
 image: ./vagrant.png
 imageProvider: [
-  'Hashicorp',
+  'HashiCorp',
   'https://www.hashicorp.com/brand'
 ]
 tags:
@@ -11,8 +11,8 @@ tags:
 - web tech
 resources: [
   ['https://www.vagrantup.com/docs/', 'Vagrant website'],
-  ['https://danilodellaquila.com/en/blog/vagrant-and-virtualbox-installation-on-fedora', 'Vagrant and Virtualbox Installation on Fedora - by D. Dellaquila'],
-  ['https://stackoverflow.com/questions/22717428/vagrant-error-failed-to-mount-folders-in-linux-guest', 'Stackoverflow answer for mounting problem']
+  ['https://danilodellaquila.com/en/blog/vagrant-and-virtualbox-installation-on-fedora', 'Vagrant and VirtualBox Installation on Fedora - by D. Dellaquila'],
+  ['https://stackoverflow.com/questions/22717428/vagrant-error-failed-to-mount-folders-in-linux-guest', 'Stack Overflow answer for mounting problem']
 ]
 published: true
 ---
@@ -62,7 +62,7 @@ set up for us.
 
 ### Requirements
 
-Vagrant requires virtualization application, like VMWare or VirtualBox. Because
+Vagrant requires a virtualization application, like VMware or VirtualBox. Because
 by default vagrant supports VirtualBox, I’m going to use that too.
 
 ### Vagrantfile
@@ -97,7 +97,7 @@ uname -r
 
 If you got a kernel update, reboot system.
 
-Install Virtualbox dependencies.
+Install VirtualBox dependencies.
 
 ```bash {numberLines: true}
 dnf install binutils gcc make patch libgomp glibc-headers \
@@ -124,7 +124,7 @@ usermod -a -G vboxusers USERNAME
 sudo dnf install vagrant
 ```
 
-Note that Fedora use libvirt as default provider, so to use Virtualbox instead
+Note that Fedora uses libvirt as the default provider, so to use VirtualBox instead
 you need to set an environment variable for it.
 
 ```bash
@@ -136,20 +136,20 @@ sudo dnf install -y vagrant vagrant-libvirt libvirt-devel
 First we gonna need project folder (create one or use existing). Navigate to the
 folder in terminal.<br />
 
-Create inital Vagrantfile.
+Create an initial Vagrantfile.
 
 ```bash
 vagrant init centos/7
 ```
 
-To run Vagrant machine, run following command. This wil install and set up our
-virtual machine with setting that is described in Vagrantfile.
+To run the Vagrant machine, use the following command. This will install and set up our
+virtual machine with the settings described in the Vagrantfile.
 
 ```bash
 vagrant up --provider virtualbox
 ```
 
-By default Vagrant shares project folders with quest machine. For better
+By default, Vagrant shares project folders with the guest machine. For better
 overview, I’m gonna create new folder under project folder and move my project
 files there. In Vagrantfile I define new shared folder.
 
@@ -158,8 +158,8 @@ config.vm.synced_folder "./game", "/server/website"
 ```
 
 Now, before rebooting virtual machine, if you are using VirtualBox we need to
-install Vagrant plugin to make folder sharing possable between guest virtual
-machine and host machine.
+install a Vagrant plugin to make folder sharing possible between the guest virtual
+machine and the host machine.
 
 ```bash
 vagrant plugin install vagrant-vbguest
@@ -171,8 +171,8 @@ When installation is completed, we need to reboot virtual machine.
 vagrant reload
 ```
 
-To access my project thought webbrowser we gonna need to forward ports and set
-up simple server.
+To access my project through a web browser, we need to forward ports and set
+up a simple server.
 
 ```bash
 config.vm.network "forwarded_port", guest: 80, host: 8080

@@ -1,5 +1,5 @@
 ---
-title: Creating CLI tool in Python - part 2
+title: Creating a CLI tool in Python - part 2
 date: 2019-11-04
 image: ./cli.jpg
 imageAuthor: [
@@ -13,7 +13,7 @@ resources: [
   ['https://www.python.org/', 'Python'],
   ['https://palletsprojects.com/p/click', 'Click package for CLI creation'],
   ['https://docs.python.org/3/library/unittest.html', 'unittest'],
-  ['https://github.com/aaronuurman/assistant', 'Github repository for this post series']
+  ['https://github.com/aaronuurman/assistant', 'GitHub repository for this post series']
 ]
 published: true
 ---
@@ -216,4 +216,4 @@ def test_empty_string_is_null_or_whitespace_true(self):
 In this post I created a subcommand for the CLI tool called "blog", this command takes in an argument called "title" and I added basic validation for argument. Based on validation application print to command line an error or success.<br />
 I also covered this logic with a unit tests that I'm running from my editor.<br />
 In the next post I'm going to implement a new argument to a "blog" command called image and add image download logic.<br />
-Like always, the source code of this post is available in <a href="https://github.com/aaronuurman/assistant" target='blank'>Github</a>.
+Like always, the source code of this post is available in <a href="https://github.com/aaronuurman/assistant" target='blank'>GitHub</a>.

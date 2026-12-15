@@ -9,7 +9,7 @@ title: Uses
 
 ### Operating system
 
-[Fedora 32 Workstation](https://getfedora.org/en/workstation) [Gnome](https://www.gnome.org) edition.
+[Fedora 32 Workstation](https://getfedora.org/en/workstation) [GNOME](https://www.gnome.org) edition.
 
 ### App Store
 
@@ -29,9 +29,9 @@ title: Uses
 ### Desktop Apps
 
 - [Mozilla Firefox](https://www.mozilla.org/en-US/firefox/new/)
-- [Gnome Photos](https://wiki.gnome.org/Apps/Photos)
-- [Gnome Calendar](https://wiki.gnome.org/Apps/Calendar)
-- [Gnome Tweaks](https://wiki.gnome.org/Apps/Tweaks)
+- [GNOME Photos](https://wiki.gnome.org/Apps/Photos)
+- [GNOME Calendar](https://wiki.gnome.org/Apps/Calendar)
+- [GNOME Tweaks](https://wiki.gnome.org/Apps/Tweaks)
 - [FeedReader](https://jangernert.github.io/FeedReader/)
 - [Postman](https://www.postman.com/)
 - [Peek](https://peek.uploadedlobster.com/)
@@ -52,10 +52,10 @@ title: Uses
 ### CLI tools
 
 - [Yarn](https://yarnpkg.com/)
-- [Gatsby-cli](https://yarnpkg.com/package/gatsby-cli)
+- [Gatsby CLI](https://yarnpkg.com/package/gatsby-cli)
 - [Create React App](https://create-react-app.dev/)
 - [Angular CLI](https://cli.angular.io/)
-- [.Net Core 3.1](https://dotnet.microsoft.com/download)
+- [.NET Core 3.1](https://dotnet.microsoft.com/download)
 - [Expo CLI](https://expo.io/tools#cli)
 
 ## Hardware

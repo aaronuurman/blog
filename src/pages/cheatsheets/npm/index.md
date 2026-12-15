@@ -5,7 +5,7 @@ title: Npm
 
 # Npm
 
-## Run local developement project
+## Run a local development project
 
 ```bash
 npm run dev

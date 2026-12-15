@@ -1,5 +1,5 @@
 ---
-title: Creating CLI tool in Python - part 1
+title: Creating a CLI tool in Python - part 1
 date: 2019-10-28
 image: ./cli.jpg
 imageAuthor:
@@ -26,7 +26,7 @@ resources:
     ['https://pypi.org/project/setuptools/', 'Setuptools'],
     [
       'https://github.com/aaronuurman/assistant',
-      'Github repository for this post series',
+      'GitHub repository for this post series',
     ],
   ]
 published: true
@@ -38,13 +38,13 @@ This is the first post of automation series, I will create multiple posts about 
 
 Command-line interface (CLI) provides a possibility to interact with the computer using successive lines of text that are invoked through the command-line.
 As a developer I use CLI tools daily, they are simple to use and often fits my need.<br />
-When I did a bit of research about how to build a great CLI experience I discovered a Jeff Dickery presentation <a href="https://www.youtube.com/watch?v=Izx3-KSuaM8" target='blank'>Building Great CLI Experiences in Node</a>. I strongly suggest to check it out.
+When I did a bit of research about how to build a great CLI experience I discovered a Jeff Dickey presentation <a href="https://www.youtube.com/watch?v=Izx3-KSuaM8" target='blank'>Building Great CLI Experiences in Node</a>. I strongly suggest to check it out.
 
 ### Tooling
 
-For this project I'm going to use Python as a programming language. When lookin for
-a frameworks for creating a CLI tools in python I discovered a open source package
-[Click](https://palletsprojects.com/p/click/). I think click provides all I nead for this project.
+For this project I'm going to use Python as a programming language. When looking for
+a framework for creating CLI tools in Python, I discovered an open-source package
+called [Click](https://palletsprojects.com/p/click/). I think Click provides all I need for this project.
 <br />
 To install our tool I'm going to use [Python Package Installer a.k.a. pip](https://pip.pypa.io/en/stable/)
 and package that makes installing easier - [Setuptools](https://pypi.org/project/setuptools/).
@@ -71,8 +71,8 @@ def cli():
 
 ### setup.py
 
-This is a setup file needed for setuptool to make this project installable.
-In this file, I defined a package name, version, the python modules that should be installed, dependencies that setuptool needs to install and entry points.
+This is a setup file needed for Setuptools to make this project installable.
+In this file, I defined a package name, version, the Python modules that should be installed, dependencies that Setuptools needs to install and entry points.
 
 ```python
 from setuptools import setup
@@ -121,5 +121,5 @@ To run the project simply type `assistant` and this will print "Hello World!".
 ### Summary
 
 In this post, I created an initial project structure, defined a setup.py file for package installer and made the CLI tool to print "Hello World!".<br />
-In the next post, I will define basic business logic for assistant and write a first part of the logic - definening a first command and doing some validation for arguments.<br />
-This project code is available in <a href="https://github.com/aaronuurman/assistant" target='blank'>Github</a>.
+In the next post, I will define basic business logic for assistant and write a first part of the logic - defining the first command and doing some validation for arguments.<br />
+This project code is available in <a href="https://github.com/aaronuurman/assistant" target='blank'>GitHub</a>.

@@ -1,5 +1,5 @@
 ---
-title: Creating CLI tool in Python - part 4
+title: Creating a CLI tool in Python - part 4
 date: 2019-11-25
 image: ./creating-cli-tool-in-python-part-4.jpg
 imageAuthor: ['Franck V.', 'https://unsplash.com/@franckinjapan']
@@ -9,13 +9,13 @@ tags:
 resources: [
   ['https://www.python.org', 'Python'],
   ['https://docs.python.org/3/library/unittest.html', 'unittest'],
-  ['https://github.com/aaronuurman/assistant', 'Github repository for this post series']
+  ['https://github.com/aaronuurman/assistant', 'GitHub repository for this post series']
 ]
 published: true
 ---
 
 In a previous post, I added an image option to blog command, did some refactoring and
-added some unit tests. I this post I'm going to do some more refactoring, to come up with a better project structure, add additional tasks and try to get it all together so that I could start adding more commands. <br />
+added some unit tests. In this post I'm going to do some more refactoring, to come up with a better project structure, add additional tasks and try to get it all together so that I could start adding more commands. <br />
 Probably this will be my last post about this tool, from now on I will extend it if I have some task that can be automated.
 
 ### Overview
@@ -31,7 +31,7 @@ This is a current flow of a blog command:
 
 </div>
 
-When runnind tool on command line it gives now a really good overview what tasks are running and how many left.
+Running the tool on the command line now gives a really good overview of which tasks are running and how many are left.
 
 <div class="zoom">
 
@@ -183,4 +183,4 @@ Each task is then called using `execute()` method.
 
 ### Summary
 
-In conclusion, this was a really fun and useful project. I learned quite a lot about Python and unit testing. I would that now the main structure for this tool is created it should be quite easy to add new commands. So now I need to just come up with an idea what to automate :)
+In conclusion, this was a really fun and useful project. I learned quite a lot about Python and unit testing. I would say that now the main structure for this tool is created it should be quite easy to add new commands. So now I need to just come up with an idea what to automate :)
