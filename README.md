@@ -15,6 +15,17 @@ npm run build    # Static HTML and assets in dist/
 npm run preview  # Serve the production build locally
 ```
 
+## Quality checks
+
+Run `npm run ci` after `npm ci` to reproduce the pull request checks locally.
+GitHub Actions also runs these checks on pushes to `master`.
+
+- `npm run check` checks Astro templates and TypeScript.
+- `npm run check:format` checks formatting. Use `npm run format` to fix it.
+- `npm run check:spelling` checks the README and Markdown content, excluding code examples. Add verified names and technical terms to `cspell.json`.
+- `npm run build` generates the production site.
+- `npm run check:links` checks the generated HTML in `dist/` for broken internal links, fragments and assets. External sites are skipped.
+
 ## Writing posts
 
 Create `src/posts/<slug>/index.md` and put its cover image in the same folder.
