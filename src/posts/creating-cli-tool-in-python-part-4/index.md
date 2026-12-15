@@ -36,6 +36,7 @@ When runnind tool on command line it gives now a really good overview what tasks
 <div class="zoom">
 
 <img
+  referrerpolicy="no-referrer"
   src="https://i.imgur.com/ZqJzeVQ.gif"
   alt="Demonstration of a CLI tool"
   class="my-1"
@@ -48,6 +49,7 @@ After running this command I can see new branch:
 <div class="zoom">
 
 <img
+  referrerpolicy="no-referrer"
   src="https://i.imgur.com/itlBHLh.png"
   alt="Branch created example"
   class="my-1"
@@ -60,6 +62,7 @@ And I can see a initial commit for a new post:
 <div class="zoom">
 
 <img
+  referrerpolicy="no-referrer"
   src="https://i.imgur.com/eTKKVTr.png"
   alt="Initial commit example"
   class="my-1"

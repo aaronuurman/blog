@@ -41,6 +41,7 @@ logic on C#.
 <div class="zoom">
 
 <img
+  referrerpolicy="no-referrer"
   src="https://i.imgur.com/1vMo2gR.png"
   alt="Common Language Runtime scheme"
   class="my-1"

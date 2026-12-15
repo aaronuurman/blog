@@ -40,6 +40,7 @@ assistant blog --title "Title of the blog" --image "https://unsplash.com/photos/
 <div class="zoom">
 
 <img
+  referrerpolicy="no-referrer"
   src="https://i.imgur.com/39Uy4AR.gif"
   alt="Demonstration of a CLI tool"
   class="my-1"

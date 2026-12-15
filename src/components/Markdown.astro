@@ -56,13 +56,19 @@ import button from './Button/copy.module.css'
   }
 </script>
 <style is:global>
+  .markdown p > img:only-child {
+    display: block;
+  }
   .markdown pre {
     margin: 1em 0;
     padding: 1em;
     overflow-x: auto;
     border-radius: 3px;
     counter-reset: line;
-    line-height: 1.3em;
+    font: 1rem 'Courier New', Courier, monospace;
+  }
+  .markdown pre code {
+    font: inherit;
   }
   .markdown pre .line::before {
     counter-increment: line;

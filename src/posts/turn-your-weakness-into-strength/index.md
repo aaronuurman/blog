@@ -24,6 +24,7 @@ develop a Javascript app and we decided that I'm going to do this.
 <div class="zoom">
 
 <img
+  referrerpolicy="no-referrer"
   src="https://i.imgur.com/bOvhdk6m.jpg"
   alt="Console meme"
   class="my-1"
@@ -62,7 +63,7 @@ would take you now?<br />
 
 <div class="zoom">
 
-<img src="https://i.imgur.com/vOPoc1Um.jpg" alt="Power meme" class="my-1" />
+<img referrerpolicy="no-referrer" src="https://i.imgur.com/vOPoc1Um.jpg" alt="Power meme" class="my-1" />
 
 </div>
 
