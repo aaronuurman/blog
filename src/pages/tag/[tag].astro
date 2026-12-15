@@ -1,0 +1,22 @@
+---
+import type {InferGetStaticPropsType} from 'astro'
+import Layout from '../../layouts/Layout.astro'
+import Articles from '../../components/Articles.astro'
+import {postsByTag, tagSlug} from '../../posts'
+
+export async function getStaticPaths() {
+  const groups = await postsByTag()
+  return [...groups].map(([tag, posts]) => ({
+    params: {tag: tagSlug(tag)},
+    props: {tag, posts},
+  }))
+}
+type Props = InferGetStaticPropsType<typeof getStaticPaths>
+const {tag, posts} = Astro.props
+const title = `Post${posts.length === 1 ? '' : 's'} tagged with "${tag}"`
+---
+
+<Layout title={title}>
+  <h1>{title}</h1>
+  <Articles posts={posts} tagged />
+</Layout>

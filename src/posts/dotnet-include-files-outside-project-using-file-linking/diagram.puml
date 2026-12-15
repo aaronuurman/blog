@@ -1,0 +1,42 @@
+@startuml
+skinparam DefaultTextAlignment center
+skinparam WrapWidth 120
+skinparam Shadowing false
+skinparam BackgroundColor White
+skinparam RectangleBorderThickness 0.5
+skinparam ActivityBorderThickness 0.5
+skinparam ActivityArrowFontSize 11
+skinparam AgentBorderThickness 0.5
+skinparam ArrowThickness 0.5
+skinparam ArrowFontStyle Plain
+skinparam NoteBorderThickness 0.5
+skinparam ClassBorderThickness 0.5
+left to right direction
+
+folder "Project solution" {
+  folder "UnitTests" {
+    folder "Resources" as UnitResources {
+      file "somefile.jpg" as unitfile1
+      file "someotherfile.jpg" as unitfile2
+    }
+  }
+
+  folder "IntregrationTests" {
+    folder "Resources" as IntResources {
+      file "somefile.jpg" as intfile1
+      file "someotherfile.jpg" as intfile2
+    }
+  }
+
+  folder "Shared" {
+    folder "TestResources" as Resources {
+      file "somefile.jpg" as file1
+      file "someotherfile.jpg" as file2
+    }
+  }
+}
+
+Resources -UP-> UnitResources : linked
+Resources --> IntResources : linked
+
+@enduml

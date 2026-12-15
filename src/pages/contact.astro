@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro'
+import input from '../styles/input.module.css'
+import s from '../styles/spacing.module.css'
+import buttons from '../styles/buttons.module.css'
+const fields = [s.p_1, s.m_y_1]
+---
+
+<Layout title="Contact">
+  <h1>Contact</h1>
+  <form
+    name="contact"
+    method="post"
+    netlify-honeypot="bot-field"
+    data-netlify="true"
+  >
+    <div class={input.inputs}>
+      <div>
+        <input type="hidden" name="form-name" value="contact" />
+        <input type="hidden" name="bot-field" />
+        <input
+          aria-label="Name input"
+          class:list={fields}
+          type="text"
+          name="name"
+          id="name"
+          placeholder="Name"
+        />
+        <input
+          aria-label="Email address input"
+          class:list={fields}
+          type="email"
+          name="email"
+          id="email"
+          placeholder="Email"
+        />
+        <input
+          aria-label="Subject input"
+          class:list={fields}
+          name="subject"
+          id="subject"
+          placeholder="Subject"
+        />
+      </div>
+      <textarea
+        aria-label="Text area input"
+        class:list={fields}
+        name="message"
+        id="message"
+        placeholder="Message"></textarea>
+    </div>
+    <button
+      class:list={[buttons.btn_submit, s.p_1, s.m_t_2]}
+      type="submit"
+      id="submit">Submit</button
+    >
+  </form>
+</Layout>

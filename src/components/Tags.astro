@@ -1,0 +1,26 @@
+---
+import {tagSlug, type Post} from '../posts'
+import styles from './Tags/tags.module.css'
+import s from '../styles/spacing.module.css'
+interface Props {
+  tags: string[]
+  groups?: Map<string, Post[]>
+}
+const {tags, groups} = Astro.props
+const padding = groups
+  ? [s.p_y_1, s.p_r_1, s.m_x_1, s.m_y_1]
+  : [s.p_r_08, s.p_y_04]
+---
+
+<div class:list={[styles.tags, groups && styles.wrapper]}>
+  {
+    [...tags].sort().map((tag) => (
+      <a href={`/tag/${tagSlug(tag)}/`}>
+        <div class:list={[styles[tagSlug(tag)], s.p_l_2, ...padding]}>
+          {tag}
+          {groups && `(${groups.get(tag)?.length})`}
+        </div>
+      </a>
+    ))
+  }
+</div>

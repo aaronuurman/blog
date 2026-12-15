@@ -1,0 +1,34 @@
+@startuml
+skinparam DefaultTextAlignment center
+skinparam WrapWidth 120
+skinparam Shadowing false
+skinparam BackgroundColor White
+skinparam RectangleBorderThickness 0.5
+skinparam ActivityBorderThickness 0.5
+skinparam ActivityArrowFontSize 11
+skinparam AgentBorderThickness 0.5
+skinparam ArrowThickness 0.5
+skinparam ArrowFontStyle Plain
+skinparam NoteBorderThickness 0.5
+skinparam ClassBorderThickness 0.5
+
+start
+if (Project path validation) then (invalid)
+	:Current CLI location;
+else (valid)
+endif
+
+if (Directory validation) then (valid)
+	if (Title validation) then (valid)
+		if (Image validation) then (valid)
+			:Download image;
+			:Get image data;
+			:Create blog post starter;
+		else (invalid)
+		endif
+	else (invalid)
+	endif
+else (invalid)
+endif
+end
+@enduml

@@ -1,0 +1,100 @@
+---
+import '../styles/main.css'
+import '../components/Article/article.module.css'
+import header from '../components/Header/header.module.css'
+import menu from '../components/Navigation/navigation.module.css'
+import main from '../components/Container/container.module.css'
+import footer from '../components/Footer/footer.module.css'
+import social from '../components/SocialMedia/socialMedia.module.css'
+import space from '../styles/spacing.module.css'
+
+interface Props {
+  title: string
+  image?: string
+}
+const {title, image} = Astro.props
+const author = 'Aaron Uurman'
+const description = 'Software developer, blogger'
+const links = ['tags', 'about', 'uses', 'cheatsheets', 'contact']
+const profiles = {
+  github: 'https://github.com/aaronuurman',
+  linkedin: 'https://www.linkedin.com/in/aaronuurman',
+  twitter: 'https://twitter.com/aaronuurman',
+}
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} - {author}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={image ? 'article' : 'website'} />
+    <meta
+      property="og:image"
+      content={new URL(image ?? '/icon.png', Astro.site)}
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:creator" content="@aaronuurman" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="theme-color" content="#0b56a5" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/favicons/favicon.ico" />
+    <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png" />
+  </head>
+  <body>
+    <header>
+      <div class:list={[header.container, space.p_x_08]}>
+        <h2><a href="/">{author}</a></h2>
+        <div class={menu.menuwrap}>
+          <input
+            aria-label="Toggle main menu"
+            type="checkbox"
+            class={menu.toggler}
+          />
+          <div class={menu.hamburger}><div></div></div>
+          <nav>
+            <ul>
+              {
+                links.map((link) => (
+                  <li class={space.p_1}>
+                    <a href={`/${link}/`}>{link}</a>
+                  </li>
+                ))
+              }
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+    <main class:list={[main.container, space.p_x_08, space.p_y_2]}>
+      <slot />
+    </main>
+    <footer class={space.p_y_2}>
+      <div class:list={[footer.container, space.p_x_08]}>
+        <div>Copyright © {new Date().getFullYear()} {author}</div>
+        <ul class={social.socialmedia}>
+          {
+            Object.entries(profiles).map(([name, href]) => (
+              <li>
+                <a
+                  href={href}
+                  aria-label={name}
+                  class={social[name]}
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <i class={`fa fa-lg fa-${name}`} />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -15,5 +15,5 @@
 		"CoenraadS.bracket-pair-colorizer"
 	],
 	"forwardPorts": [8000,9988],
-	"postCreateCommand": "yarn install",
+	"postCreateCommand": "npm ci",
 }

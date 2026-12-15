@@ -1,0 +1,103 @@
+---
+import {Image} from 'astro:assets'
+import {render} from 'astro:content'
+import Layout from '../layouts/Layout.astro'
+import Markdown from '../components/Markdown.astro'
+import Tags from '../components/Tags.astro'
+import {publishedPosts, type Post} from '../posts'
+import author from '../components/ImageAuthor/imageAuthor.module.css'
+import resourcesStyle from '../components/Resources/resources.module.css'
+import styles from '../styles/single-post-template.module.css'
+import s from '../styles/spacing.module.css'
+
+export async function getStaticPaths() {
+  return (await publishedPosts()).map((post) => ({
+    params: {slug: post.id},
+    props: {post},
+  }))
+}
+interface Props {
+  post: Post
+}
+const {post} = Astro.props
+const {title, tags, image, imageAuthor, imageProvider, resources} = post.data
+const {Content} = await render(post)
+const shortname =
+  import.meta.env.PUBLIC_DISQUS_NAME ?? import.meta.env.GATSBY_DISQUS_NAME
+const url = new URL(Astro.url.pathname, Astro.site).href
+---
+
+<Layout title={title} image={image.src}>
+  <article class={s.p_x_08}>
+    <h1>{title}</h1>
+    <Tags tags={tags} />
+    <Image
+      src={image}
+      alt=""
+      class={styles.article_cover}
+      width={980}
+      widths={[480, 980]}
+      sizes="(max-width: 980px) 100vw, 980px"
+    />
+    {
+      (imageAuthor || imageProvider) && (
+        <div class={author.imgprovider}>
+          Photo by:{' '}
+          {imageAuthor && (
+            <a href={imageAuthor[1]} target="_blank">
+              {imageAuthor[0]}
+            </a>
+          )}
+          {imageAuthor && imageProvider && ' / '}
+          {imageProvider && (
+            <a href={imageProvider[1]} target="_blank">
+              {imageProvider[0]}
+            </a>
+          )}
+        </div>
+      )
+    }
+    <section class={s.m_t_2}><Markdown><Content /></Markdown></section>
+    {
+      resources.length > 0 && (
+        <details class:list={[resourcesStyle.resources, s.p_y_2]}>
+          <summary>Available resources</summary>
+          <ul class:list={[s.p_t_2, s.p_x_1]}>
+            {resources.map(([href, label]) => (
+              <li class={s.p_b_1}>
+                <a href={href} target="_blank">
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )
+    }
+    {
+      shortname && (
+        <div
+          id="disqus_thread"
+          data-shortname={shortname}
+          data-url={url}
+          data-title={title}
+        />
+      )
+    }
+  </article>
+</Layout>
+<script>
+  const thread = document.querySelector<HTMLElement>('#disqus_thread')
+  if (thread) {
+    const {url, title, shortname} = thread.dataset
+    Object.assign(window, {
+      disqus_config(this: {page: {url?: string; title?: string}}) {
+        this.page.url = url
+        this.page.title = title
+      },
+    })
+    const embed = document.createElement('script')
+    embed.src = `https://${shortname}.disqus.com/embed.js`
+    document.head.append(embed)
+  }
+</script>
