@@ -57,6 +57,8 @@ typings/
 # Astro build output
 .astro/
 dist/
+.wrangler/
+.dev.vars
 
 # Mac files
 .DS_Store

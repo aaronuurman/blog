@@ -9,6 +9,8 @@
   "version": "1.1.0",
   "scripts": {
     "build": "astro build",
+    "preview:cloudflare": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
     "dev": "astro dev --port 9988 --open",
     "dev-m": "astro dev --host 0.0.0.0 --port 8000",
     "preview": "astro preview",
@@ -31,6 +33,7 @@
     "linkinator": "^8.1.0",
     "prettier": "^3.6.2",
     "prettier-plugin-astro": "^0.14.1",
-    "typescript": "~5.9.3"
+    "typescript": "~5.9.3",
+    "wrangler": "^4.177.0"
   }
 }
