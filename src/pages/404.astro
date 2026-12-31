@@ -1,0 +1,71 @@
+---
+import Layout from '../layouts/Layout.astro'
+---
+
+<Layout title="Page not found">
+  <article>
+    <svg viewBox="0 0 300 120" role="img" aria-label="404">
+      <g
+        fill="none"
+        stroke="currentColor"
+        stroke-width="12"
+        stroke-linejoin="round"
+      >
+        <path id="four" d="M59 106V14L8 78H82"></path>
+        <use href="#four" x="210"></use>
+        <circle cx="145" cy="50" r="37"></circle>
+        <path d="M171 76l29 29"></path>
+        <path d="M180 85l20 20" stroke="var(--yellow)" stroke-width="17"></path>
+        <path d="M126 50a19 19 0 0 1 19-19" stroke-width="5"></path>
+      </g>
+    </svg>
+    <h1>Page not found</h1>
+    <p>Even a good <code>grep</code> couldn’t find this one.</p>
+    <a class="home" href="/">Back to the blog</a>
+    <p class="browse">
+      Or browse <a href="/tags/">tags</a> and <a href="/cheatsheets/"
+        >cheatsheets</a
+      >.
+    </p>
+  </article>
+</Layout>
+
+<style>
+  article {
+    text-align: center;
+    padding: clamp(2rem, 7vw, 5rem) 1rem;
+    color: var(--dark-gray);
+  }
+  svg {
+    width: min(80%, 18rem);
+    color: var(--intense-blue);
+  }
+  h1 {
+    padding: 0.6em 0 0.3em;
+  }
+  p {
+    color: var(--medium-gray);
+  }
+  code {
+    background: var(--gray);
+    padding: 0.1em 0.3em;
+  }
+  .home {
+    display: inline-block;
+    margin: 2rem 0 1rem;
+    padding: 0.85em 1.5em;
+    border-radius: 4px;
+    background: var(--blue);
+    color: var(--white);
+  }
+  .home:hover {
+    background: var(--intense-blue);
+  }
+  .browse {
+    font-size: 1rem;
+  }
+  .browse a {
+    color: var(--intense-blue);
+    text-decoration: underline;
+  }
+</style>
